@@ -20,7 +20,7 @@
 </div>
 
 
-<h3>「コードを書き、学び続ける。」</h3>
+<!--<h3>「コードを書き、学び続ける。」</h3> -->
 
 <p>
   B.Tech CSE (AI &amp; ML) · AI Systems · Backend · Open Source
