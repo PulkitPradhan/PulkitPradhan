@@ -85,23 +85,18 @@ Contributing to open-source software, learning from real codebases, reviews, CI 
 
 --->
 
+
 ### `> tech_stack`
 
 <div align="center">
 
 <h4>Languages</h4>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,ts,js,kotlin&theme=dark&perline=5" height="48" alt="Languages"/>
-
-<br><br>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="SQL"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,ts,js&theme=dark" height="48" alt="Programming Languages"/>
 
 <h4>AI / Machine Learning</h4>
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch"/>
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="TensorFlow"/>
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn"/>
 &nbsp;
@@ -115,29 +110,37 @@ Contributing to open-source software, learning from real codebases, reviews, CI 
 <img src="https://img.shields.io/badge/AI_Agents-7aa2f7?style=for-the-badge&logoColor=1a1b26" alt="AI Agents"/>
 <img src="https://img.shields.io/badge/MCP-bb9af7?style=for-the-badge&logoColor=1a1b26" alt="MCP"/>
 <img src="https://img.shields.io/badge/RAG-1a1b26?style=for-the-badge" alt="RAG"/>
-<img src="https://img.shields.io/badge/Evaluations-9ece6a?style=for-the-badge&logoColor=1a1b26" alt="Evals"/>
+<img src="https://img.shields.io/badge/Evaluations-9ece6a?style=for-the-badge" alt="Evaluations"/>
 
-<h4>Backend / Infrastructure</h4>
+<h4>Backend / Databases</h4>
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mongodb,docker,git,github,linux&theme=dark&perline=8" height="48" alt="Backend and Infrastructure"/>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mysql,sqlite&theme=dark&perline=6" height="48" alt="Backend and Databases"/>
 
-<h4>Frontend / Tools</h4>
+<h4>Systems / Infrastructure</h4>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,figma,arch,neovim,vscode&theme=dark&perline=8" height="48" alt="Frontend and Development Tools"/>
+<img src="https://skillicons.dev/icons?i=linux,arch,docker,qt&theme=dark" height="48" alt="Systems and Infrastructure"/>
+
+<h4>Frontend</h4>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" height="48" alt="Frontend"/>
+
+<h4>Development Tools</h4>
+
+<img src="https://skillicons.dev/icons?i=git,github,neovim,vscode&theme=dark" height="48" alt="Development Tools"/>
 
 </div>
 
 ---
 
-### `> git log --graph`
+<!--### `> git log --graph`
 
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=PulkitPradhan&bg_color=1a1b26&color=bb9af7&line=7aa2f7&point=f7768e&area=true&area_color=7aa2f7&hide_border=true" width="95%" alt="GitHub Contribution Activity"/>
 
 </div>
-
 ---
+-->
 
 <div align="center">
 
